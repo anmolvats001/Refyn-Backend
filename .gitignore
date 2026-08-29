@@ -1,0 +1,6 @@
+﻿**/firebase_json.json
+.env
+secrets/*.json
+**/build/
+**/.gradle/
+**/target/
